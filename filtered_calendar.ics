@@ -7,7 +7,7 @@ X-WR-CALNAME:Aron Butler
 X-WR-CALDESC:The event schedule for Aron Butler's teams
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-11-30 17:39:36
+X-TS-TIMESTAMP:2026-11-30 21:57:17
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -25,24 +25,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 TZNAME:EST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-DTSTAMP:20260218T202528
-UID:10115426-363004505
-DTSTART;TZID=America/New_York:20260530T150028
-DTEND;TZID=America/New_York:20260530T162028
-DESCRIPTION:Location: Fuller Park\n Players are required to wear full crush
-  kit with orange umbro jersey\, black umbro shorts and orange umbro socks.
-  Please bring green practice jersey in the event that there are conflictin
- g uniform colors. \n\nPlayers should arrive 30 minutes prior to the start 
- of the game for warm ups. Please list your players availability so that we
-  can arrange for subs if needed. -  \n Uniform: Orange Umbro jersey\, Blac
- k Umbro shorts\, Orange Umbro socks (Arrival Time:  2:30 PM (Eastern Time 
- (US & Canada)))
-LAST-MODIFIED:20260218T202528
-LOCATION:1519 Fuller Rd\nAnn Arbor MI 48105\nUnited States
-SEQUENCE:0
-SUMMARY:2012 MFG 25-26 vs Legends FC Girls Blue
-END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260601T142438
 UID:10115426-366654714
