@@ -7,7 +7,7 @@ X-WR-CALNAME:Aron Butler
 X-WR-CALDESC:The event schedule for Aron Butler's teams
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT1H
-X-TS-TIMESTAMP:2026-12-05 21:57:18
+X-TS-TIMESTAMP:2026-12-06 01:57:21
 BEGIN:VTIMEZONE
 TZID:America/New_York
 BEGIN:DAYLIGHT
@@ -25,24 +25,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 TZNAME:EST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-DTSTAMP:20260511T214304
-UID:10115426-363004987
-DTSTART;TZID=America/New_York:20260605T190044
-DTEND;TZID=America/New_York:20260605T202044
-DESCRIPTION:Location: Boulan Park\n Players are required to wear full crush
-  kit with orange umbro jersey\, black umbro shorts and orange umbro socks.
-  Please bring green practice jersey in the event that there are conflictin
- g uniform colors. \n\nPlayers should arrive 30 minutes prior to the start 
- of the game for warm ups. Please list your players availability so that we
-  can arrange for subs if needed. -  \n Uniform: Orange Umbro jersey\, Blac
- k Umbro shorts\, Orange Umbro socks (Arrival Time:  6:30 PM (Eastern Time 
- (US & Canada)))
-LAST-MODIFIED:20260511T214304
-LOCATION:3671 Crooks Rd\nTroy MI 48084\nUnited States
-SEQUENCE:0
-SUMMARY:2012 MFG 25-26 at Blackhawks Sports Club 2012/2013G
-END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260604T125116
 UID:10115426-366654715
